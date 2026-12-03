@@ -1,0 +1,814 @@
+{
+ "Objects": [
+  {
+   "name": "Land_Tower_TC2_Base",
+   "pos": [
+    17225.278,
+    58.693,
+    20206.484
+   ],
+   "ypr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Tower_TC2_Mid",
+   "pos": [
+    17225.278,
+    108.293,
+    20206.484
+   ],
+   "ypr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Tower_TC2_Top",
+   "pos": [
+    17225.278,
+    157.993,
+    20206.484
+   ],
+   "ypr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "StaticObj_Bridge_Metal_25",
+   "pos": [
+    17110.912,
+    59.216,
+    19976.67
+   ],
+   "ypr": [
+    150.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "StaticObj_Bridge_Metal_25",
+   "pos": [
+    17123.412,
+    59.216,
+    19955.019
+   ],
+   "ypr": [
+    150.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "StaticObj_Bridge_Metal_25",
+   "pos": [
+    17135.912,
+    59.216,
+    19933.368
+   ],
+   "ypr": [
+    150.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Office_Municipal2",
+   "pos": [
+    17288.398,
+    58.658,
+    11921.921
+   ],
+   "ypr": [
+    345.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Office1",
+   "pos": [
+    17371.343,
+    60.324,
+    12111.849
+   ],
+   "ypr": [
+    240.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Ruin_Church2",
+   "pos": [
+    13137.329,
+    58.115,
+    7908.87
+   ],
+   "ypr": [
+    240.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Ship_Big_BackB",
+   "pos": [
+    18772.222,
+    72.375,
+    11539.239
+   ],
+   "ypr": [
+    315.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Ship_Big_Castle",
+   "pos": [
+    18780.426,
+    82.532,
+    11547.145
+   ],
+   "ypr": [
+    315.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Ship_Big_BackA",
+   "pos": [
+    18786.577,
+    73.891,
+    11552.725
+   ],
+   "ypr": [
+    315.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Ship_Big_FrontB",
+   "pos": [
+    18819.889,
+    72.038,
+    11580.805
+   ],
+   "ypr": [
+    326.354,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Ship_Big_FrontA",
+   "pos": [
+    18835.194,
+    73.538,
+    11593.761
+   ],
+   "ypr": [
+    326.354,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "StaticObj_Wreck_Ship_Big_Lifeboat",
+   "pos": [
+    18806.424,
+    57.142,
+    11633.208
+   ],
+   "ypr": [
+    85,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Wreck_C130J_Cargo",
+   "pos": [
+    18087.796,
+    146.083,
+    16039.801
+   ],
+   "ypr": [
+    160.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Barracks6",
+   "pos": [
+    18755.092,
+    183.670,
+    14980.327
+   ],
+   "ypr": [
+    30.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Barracks5",
+   "pos": [
+    18718.247,
+    183.813,
+    15022.484
+   ],
+   "ypr": [
+    45.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Tent_Big2_1",
+   "pos": [
+    18693.359,
+    184.014,
+    15063.546
+   ],
+   "ypr": [
+    45.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Tent_Big2_3",
+   "pos": [
+    18661.085,
+    184.007,
+    15084.22
+   ],
+   "ypr": [
+    60.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Tent_Big3",
+   "pos": [
+    19137.317,
+    278.250,
+    15236.426
+   ],
+   "ypr": [
+    285.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Guardhouse2",
+   "pos": [
+    19121.484,
+    277.017,
+    15203.96
+   ],
+   "ypr": [
+    300.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    19107.63,
+    276.366,
+    15184.239
+   ],
+   "ypr": [
+    315.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    19091.39,
+    275.840,
+    15166.431
+   ],
+   "ypr": [
+    315.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    19073.027,
+    275.443,
+    15150.821
+   ],
+   "ypr": [
+    330.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Fortified_Nest_Watchtower",
+   "pos": [
+    19008.292,
+    275.214,
+    15119.498
+   ],
+   "ypr": [
+    345.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Barracks5",
+   "pos": [
+    12456.09,
+    57.854,
+    7521.553
+   ],
+   "ypr": [
+    330.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Barracks4",
+   "pos": [
+    12499.864,
+    58.509,
+    7578.833
+   ],
+   "ypr": [
+    300.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Tent_Big2_2",
+   "pos": [
+    12414.69,
+    58.486,
+    7515.229
+   ],
+   "ypr": [
+    345.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Tent_Big1_3",
+   "pos": [
+    12408.173,
+    73.596,
+    7830.485
+   ],
+   "ypr": [
+    195.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Guardhouse2",
+   "pos": [
+    12430.599,
+    72.294,
+    7821.385
+   ],
+   "ypr": [
+    210.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    12451.395,
+    70.826,
+    7809.008
+   ],
+   "ypr": [
+    210.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    12486.246,
+    67.731,
+    7775.619
+   ],
+   "ypr": [
+    225.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Barracks_Round",
+   "pos": [
+    18468.628,
+    57.904,
+    13490.248
+   ],
+   "ypr": [
+    120.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Barracks4",
+   "pos": [
+    18484.494,
+    57.220,
+    13528.468
+   ],
+   "ypr": [
+    135.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Tent_Big2_4",
+   "pos": [
+    18423.317,
+    57.265,
+    13460.645
+   ],
+   "ypr": [
+    120.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Tent_Big3",
+   "pos": [
+    18852.515,
+    137.317,
+    13365.302
+   ],
+   "ypr": [
+    255.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Guardhouse3",
+   "pos": [
+    18855.248,
+    140.380,
+    13305.164
+   ],
+   "ypr": [
+    285.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    18849.977,
+    141.620,
+    13281.544
+   ],
+   "ypr": [
+    285.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    18841.204,
+    142.947,
+    13258.989
+   ],
+   "ypr": [
+    300.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_AircraftShelter",
+   "pos": [
+    18292.981,
+    56.699,
+    13816.913
+   ],
+   "ypr": [
+    45.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_AircraftShelter",
+   "pos": [
+    18496.882,
+    56.870,
+    13784.006
+   ],
+   "ypr": [
+    330.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_ControlTower",
+   "pos": [
+    18565.846,
+    63.402,
+    13992.934
+   ],
+   "ypr": [
+    255.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Tent_Big2_2",
+   "pos": [
+    18254.335,
+    57.285,
+    13919.97
+   ],
+   "ypr": [
+    75.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    18252.757,
+    59.716,
+    13992.003
+   ],
+   "ypr": [
+    105.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    18275.892,
+    62.268,
+    14047.58
+   ],
+   "ypr": [
+    120.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Bunker1_Double",
+   "pos": [
+    19361.171,
+    149.344,
+    16455.046
+   ],
+   "ypr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Bunker1_Double",
+   "pos": [
+    19360.005,
+    149.568,
+    16431.075
+   ],
+   "ypr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Bunker2_Double",
+   "pos": [
+    19337.199,
+    149.344,
+    16456.212
+   ],
+   "ypr": [
+    90.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Bunker2_Double",
+   "pos": [
+    19362.336,
+    149.344,
+    16479.018
+   ],
+   "ypr": [
+    180.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Fortified_Nest_Big",
+   "pos": [
+    19385.142,
+    149.344,
+    16453.881
+   ],
+   "ypr": [
+    270.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_Tent_Big4",
+   "pos": [
+    19403.598,
+    150.043,
+    16432.599
+   ],
+   "ypr": [
+    300.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    19333.459,
+    149.622,
+    16432.067
+   ],
+   "ypr": [
+    45.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  },
+  {
+   "name": "Land_Mil_GuardTower",
+   "pos": [
+    19333.728,
+    149.881,
+    16478.347
+   ],
+   "ypr": [
+    135.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "enableCEPersistency": 0
+  }
+ ]
+}

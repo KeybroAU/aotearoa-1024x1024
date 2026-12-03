@@ -1,0 +1,45 @@
+{
+  "grid": 1024,
+  "cell_size_m": 25.0,
+  "terrain_size_m": 25600.0,
+  "easting": 200000,
+  "northing": 0,
+  "png_black_m": 2.0,
+  "png_white_m": 588.0,
+  "sea_level_m": 55.23,
+  "real_metres_per_game_metre": 59.98,
+  "source": "Terrarium elevation tiles, AWS Open Data (Mapzen/Nextzen), zoom 9",
+  "bounds_lonlat": [
+    166.35,
+    -47.35,
+    178.65,
+    -34.3
+  ],
+  "rotation_deg_clockwise": -0.0,
+  "reshape": {
+    "north_island_bend_deg_anticlockwise": 0.0,
+    "bend_pivot_lonlat": [
+      174.8,
+      -41.3
+    ],
+    "north_island_offset_km": [
+      0.0,
+      0.0
+    ],
+    "widen": 1.0,
+    "long_axis_deg": 72.0,
+    "east_west_stretch": 1.4
+  },
+  "centre_lonlat": [
+    172.5362,
+    -40.8342
+  ],
+  "projection": {
+    "real_m_per_game_m": 59.97717663518017,
+    "centre_u_km": 4.264803739135175,
+    "centre_v_km": -1.0205276032878032,
+    "span_km": 1439.4522392443241
+  },
+  "seed": 1840,
+  "resampled_from_grid": 4096
+}
