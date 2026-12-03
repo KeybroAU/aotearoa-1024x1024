@@ -152,23 +152,24 @@ One file per layer. **File → Import → Objects**, format **Text file** (`"tem
 
 | Layer | File in `source\objects\` | Objects |
 |---|---|---|
-| towns | `towns_tb.txt` | 3,143 |
-| sites | `pois_tb.txt` | 786 |
+| towns | `towns_tb.txt` | 3,123 |
+| sites | `pois_tb.txt` | 821 |
 | setpieces | `setpieces_tb.txt` | 54 |
-| bridges | `bridges_tb.txt` | 72 |
-| rail | `rail_tb.txt` | 1,545 |
-| powerlines | `powerlines_tb.txt` | 989 |
-| guardrails | `guardrails_tb.txt` | 1,502 |
+| bridges | `bridges_tb.txt` | 73 |
+| rail | `rail_tb.txt` | 1,572 |
+| powerlines | `powerlines_tb.txt` | 978 |
+| guardrails | `guardrails_tb.txt` | 2,880 |
 | fences | `fences_tb.txt` | 3,500 |
-| wrecks | `wrecks_tb.txt` | 133 |
-| streetlamps | `streetlamps_tb.txt` | 3,997 |
-| busstops | `busstops_tb.txt` | 47 |
-| townwrecks | `townwrecks_tb.txt` | 164 |
-| gardenfences | `gardenfences_tb.txt` | 6,774 |
-| gardentrees | `gardentrees_tb.txt` | 1,331 |
-| hedgerows | `hedgerows_tb.txt` | 14,066 |
-| rocks | `rocks_tb.txt` | 20,989 |
-| forest | `forest_tb.txt` | 357,383 (slow, save first) |
+| wrecks | `wrecks_tb.txt` | 142 |
+| streetlamps | `streetlamps_tb.txt` | 4,015 |
+| busstops | `busstops_tb.txt` | 48 |
+| townwrecks | `townwrecks_tb.txt` | 145 |
+| gardenfences | `gardenfences_tb.txt` | 6,786 |
+| gardentrees | `gardentrees_tb.txt` | 1,362 |
+| hedgerows | `hedgerows_tb.txt` | 13,836 |
+| rocks | `rocks_tb.txt` | 20,865 |
+| props | `props_tb.txt` | 14 |
+| forest | `forest_tb.txt` | 356,341 (slow, save first) |
 | lakes | `lakes_tb.txt` | 267 |
 
 Positions are the same metres as the 4096 map, so they land on this mapframe. Save after the forest import.
