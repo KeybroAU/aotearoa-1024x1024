@@ -192,7 +192,7 @@
  {
   "kind": "airfield",
   "class": "OhakeaAirfield",
-  "label": "Ōhakea Airfield",
+  "label": "\u014chakea Airfield",
   "x": 18648.4,
   "y": 14978.8,
   "tb": [
@@ -2689,7 +2689,7 @@
  {
   "kind": "surfclub",
   "class": "SurfClubWhangarei",
-  "label": "Whangārei Surf Life Saving Club",
+  "label": "Whang\u0101rei Surf Life Saving Club",
   "x": 16615.6,
   "y": 22241.9,
   "tb": [
@@ -2725,7 +2725,7 @@
  {
   "kind": "campground",
   "class": "HolidayParkTaupo",
-  "label": "Lake Taupō Holiday Park",
+  "label": "Lake Taup\u014d Holiday Park",
   "x": 19596.9,
   "y": 16939.4,
   "tb": [
@@ -2797,7 +2797,7 @@
  {
   "kind": "campground",
   "class": "HolidayParkWanaka",
-  "label": "Wānaka Lakeview Holiday Park",
+  "label": "W\u0101naka Lakeview Holiday Park",
   "x": 6109.4,
   "y": 5455.6,
   "tb": [
@@ -3513,230 +3513,6 @@
     ]
    }
   ]
- },
- {
-  "kind": "hut",
-  "class": "DocHut01",
-  "label": "",
-  "x": 12265.6,
-  "y": 9434.4,
-  "tb": [
-   212265.6,
-   9434.4
-  ],
-  "heading": 0.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut02",
-  "label": "",
-  "x": 13578.1,
-  "y": 10371.9,
-  "tb": [
-   213578.1,
-   10371.9
-  ],
-  "heading": 0.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut03",
-  "label": "",
-  "x": 10203.1,
-  "y": 8646.9,
-  "tb": [
-   210203.1,
-   8646.9
-  ],
-  "heading": 90.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut04",
-  "label": "",
-  "x": 8853.1,
-  "y": 6209.4,
-  "tb": [
-   208853.1,
-   6209.4
-  ],
-  "heading": 0.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut05",
-  "label": "",
-  "x": 5965.6,
-  "y": 4484.4,
-  "tb": [
-   205965.6,
-   4484.4
-  ],
-  "heading": 0.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut06",
-  "label": "",
-  "x": 12603.1,
-  "y": 11759.4,
-  "tb": [
-   212603.1,
-   11759.4
-  ],
-  "heading": 0.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut07",
-  "label": "",
-  "x": 7578.1,
-  "y": 5684.4,
-  "tb": [
-   207578.1,
-   5684.4
-  ],
-  "heading": 90.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut08",
-  "label": "",
-  "x": 14853.1,
-  "y": 10934.4,
-  "tb": [
-   214853.1,
-   10934.4
-  ],
-  "heading": 90.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut09",
-  "label": "",
-  "x": 11928.1,
-  "y": 10634.4,
-  "tb": [
-   211928.1,
-   10634.4
-  ],
-  "heading": 90.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut10",
-  "label": "",
-  "x": 4090.6,
-  "y": 4971.9,
-  "tb": [
-   204090.6,
-   4971.9
-  ],
-  "heading": 0.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut11",
-  "label": "",
-  "x": 20140.6,
-  "y": 15771.9,
-  "tb": [
-   220140.6,
-   15771.9
-  ],
-  "heading": 0.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut12",
-  "label": "",
-  "x": 18490.6,
-  "y": 12921.9,
-  "tb": [
-   218490.6,
-   12921.9
-  ],
-  "heading": 0.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut13",
-  "label": "",
-  "x": 5928.1,
-  "y": 6509.4,
-  "tb": [
-   205928.1,
-   6509.4
-  ],
-  "heading": 90.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut14",
-  "label": "",
-  "x": 7990.6,
-  "y": 4446.9,
-  "tb": [
-   207990.6,
-   4446.9
-  ],
-  "heading": 90.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut15",
-  "label": "",
-  "x": 2553.1,
-  "y": 4634.4,
-  "tb": [
-   202553.1,
-   4634.4
-  ],
-  "heading": 0.0,
-  "radius": 14.0,
-  "surfaces": []
- },
- {
-  "kind": "hut",
-  "class": "DocHut16",
-  "label": "",
-  "x": 11365.6,
-  "y": 8346.9,
-  "tb": [
-   211365.6,
-   8346.9
-  ],
-  "heading": 90.0,
-  "radius": 14.0,
-  "surfaces": []
  },
  {
   "kind": "farm",

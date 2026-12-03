@@ -112,7 +112,7 @@ The satellite is a shaded relief coloured from the surface mask, at 25 m per pix
 | rock | 90, 80, 75 |
 | volcanic | 120, 60, 50 |
 
-`source\water_1024.png` is the lake and river picture (red lakes, green riverbeds). Lake surfaces in `source\objects\lakes_tb.txt` are already at the raised heights.
+`source\water_1024.png` is the lake and river picture (red lakes, green riverbeds). It is only a picture. This test does not place a lake surface. The water-plane model stays on the main map.
 
 ---
 
@@ -153,7 +153,7 @@ One file per layer. **File → Import → Objects**, format **Text file** (`"tem
 | Layer | File in `source\objects\` | Objects |
 |---|---|---|
 | towns | `towns_tb.txt` | 3,123 |
-| sites | `pois_tb.txt` | 821 |
+| sites | `pois_tb.txt` | 789 |
 | setpieces | `setpieces_tb.txt` | 54 |
 | bridges | `bridges_tb.txt` | 73 |
 | rail | `rail_tb.txt` | 1,572 |
@@ -170,9 +170,8 @@ One file per layer. **File → Import → Objects**, format **Text file** (`"tem
 | rocks | `rocks_tb.txt` | 20,865 |
 | props | `props_tb.txt` | 14 |
 | forest | `forest_tb.txt` | 356,341 (slow, save first) |
-| lakes | `lakes_tb.txt` | 267 |
 
-Positions are the same metres as the 4096 map, so they land on this mapframe. Save after the forest import.
+Every object in those files is a vanilla DayZ model. The 16 DOC hut sites are not imported. The custom bach, woolshed, dairy, sign and lake-plane models are not in this repo either. Those stay on the main map. Positions match the 4096 map, so they land on this mapframe. Save after the forest import.
 
 > Check: Auckland has a grid of houses. A highway river crossing has a bridge. Forest is thick on the West Coast.
 
@@ -220,4 +219,4 @@ This is a separate world from the 4096 `@Aotearoa` mod. The class is `aotearoa10
 
 Leave `@Aotearoa` off this test. The two worlds use different prefixes, so they can both be installed, and only one is loaded.
 
-Loot is the vanilla economy on this terrain's positions. New Zealand food stays in `@AotearoaFood` on the 4096 server. Infected stand still until you generate `navmesh\aotearoa1024.nm` with NavMeshGenerator and pack again. Town signs are not in this test; their models are not packed.
+Loot is the vanilla economy on this terrain's positions. New Zealand food, town signs, DOC huts and the other custom models stay on the main map. Infected stand still until you generate `navmesh\aotearoa1024.nm` with NavMeshGenerator and pack again.
