@@ -1,0 +1,39 @@
+{
+    "WorldsData": {
+        "environmentMinTemps": [
+            12,
+            12,
+            10,
+            7,
+            4,
+            2,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11
+        ],
+        "environmentMaxTemps": [
+            23,
+            22,
+            20,
+            17,
+            14,
+            11,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21
+        ]
+    },
+    "PlayerData": {
+        "spawnGearPresetFiles": [
+            "aotearoa_spawngear_farmer.json",
+            "aotearoa_spawngear_tramper.json",
+            "aotearoa_spawngear_beach.json"
+        ]
+    }
+}

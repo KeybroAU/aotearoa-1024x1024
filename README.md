@@ -13,6 +13,6 @@ That writes `source/heightmap_1024.asc` (not committed). The script prints the r
 
 In Terrain Builder, set the mapframe to grid **1024**, cell **25** m, size **25600** m, easting **200000**, northing **0**. **File → Import → Terrain** and choose `source/heightmap_1024.asc`. The satellite and the surface mask are `source/satellite_1024.png` and `source/mask_1024.png` (25 m per pixel).
 
-The checklist is [docs/TERRAIN_BUILDER_GUIDE.md](docs/TERRAIN_BUILDER_GUIDE.md).
+The checklist, through to a packed `@Aotearoa1024` test server, is [docs/TERRAIN_BUILDER_GUIDE.md](docs/TERRAIN_BUILDER_GUIDE.md). Clone the repo to `P:\maps\aotearoa1024`, export `world\aotearoa1024.wrp` from Terrain Builder, then run `pack.bat`. The world class is `aotearoa1024`, separate from the 4096 `@Aotearoa` mod. Launch with `-mod=@Aotearoa1024`.
 
 ![Relief](preview/relief_1024.jpg)

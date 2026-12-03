@@ -1,0 +1,10 @@
+name = "Aotearoa 1024";
+author = "KeybroAU";
+version = "0.1.0";
+overview = "Test run of the Aotearoa terrain on a 1024 heightmap. Same 25.6 km island, 25 m cells. Designed by Keybro, Keybrogaming.com. Ideas and brainstorming by sirvival.";
+picture = "maps\aotearoa1024\data\branding\logo_512_ca.paa";
+logo = "maps\aotearoa1024\data\branding\icon_128_ca.paa";
+logoSmall = "maps\aotearoa1024\data\branding\icon_64_ca.paa";
+logoOver = "maps\aotearoa1024\data\branding\icon_128_ca.paa";
+tooltip = "Aotearoa 1024";
+action = "https://github.com/KeybroAU/aotearoa-1024x1024";

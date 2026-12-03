@@ -1,0 +1,94 @@
+{
+    "Areas": [
+        {
+            "AreaName": "WaiouruAmmunitionArea",
+            "Type": "ContaminatedArea_Static",
+            "TriggerType": "ContaminatedTrigger",
+            "Data": {
+                "Pos": [
+                    19361.2,
+                    94.1,
+                    16455.0
+                ],
+                "Radius": 200,
+                "PosHeight": 25,
+                "NegHeight": 10,
+                "InnerRingCount": 2,
+                "InnerPartDist": 50,
+                "OuterRingToggle": 1,
+                "OuterPartDist": 40,
+                "OuterOffset": 0,
+                "VerticalLayers": 0,
+                "VerticalOffset": 0,
+                "ParticleName": "graphics/particles/contaminated_area_gas_bigass"
+            },
+            "PlayerData": {
+                "AroundPartName": "graphics/particles/contaminated_area_gas_around",
+                "TinyPartName": "graphics/particles/contaminated_area_gas_around_tiny",
+                "PPERequesterType": "PPERequester_ContaminatedAreaTint"
+            }
+        },
+        {
+            "AreaName": "Whakaari",
+            "Type": "ContaminatedArea_Static",
+            "TriggerType": "ContaminatedTrigger",
+            "Data": {
+                "Pos": [
+                    21931.1,
+                    8.3,
+                    18909.9
+                ],
+                "Radius": 320,
+                "PosHeight": 60,
+                "NegHeight": 20,
+                "InnerRingCount": 2,
+                "InnerPartDist": 50,
+                "OuterRingToggle": 1,
+                "OuterPartDist": 40,
+                "OuterOffset": 0,
+                "VerticalLayers": 0,
+                "VerticalOffset": 0,
+                "ParticleName": "graphics/particles/contaminated_area_gas_bigass"
+            },
+            "PlayerData": {
+                "AroundPartName": "graphics/particles/contaminated_area_gas_around",
+                "TinyPartName": "graphics/particles/contaminated_area_gas_around_tiny",
+                "PPERequesterType": "PPERequester_ContaminatedAreaTint"
+            }
+        }
+    ],
+    "SafePositions": [
+        [
+            19608.7,
+            16702.5
+        ],
+        [
+            19608.7,
+            16207.6
+        ],
+        [
+            19113.7,
+            16207.6
+        ],
+        [
+            19113.7,
+            16702.5
+        ],
+        [
+            21603.1,
+            18115.6
+        ],
+        [
+            21684.4,
+            18046.9
+        ],
+        [
+            22084.4,
+            17996.9
+        ],
+        [
+            22321.9,
+            18028.1
+        ]
+    ]
+}

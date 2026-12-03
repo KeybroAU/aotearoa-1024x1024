@@ -22,11 +22,11 @@ This is the same 25.6 km Aotearoa island as [aotearoa-terrain](https://github.co
 
 ## 1. Put the source on P:
 
-- [ ] Clone this repo to **`P:\maps\aotearoa-1024`**. `source\layers.cfg` looks for the legend at `maps\aotearoa-1024\source\mapLegend.png`.
+- [ ] Clone this repo to **`P:\maps\aotearoa1024`**. The folder name is the PBO prefix. `source\layers.cfg` looks for the legend at `maps\aotearoa1024\source\mapLegend.png`.
 - [ ] In a Command Prompt:
 
 ```bat
-cd /d P:\maps\aotearoa-1024
+cd /d P:\maps\aotearoa1024
 pip install -r tools\requirements.txt
 python tools\png_to_asc.py
 ```
@@ -38,7 +38,7 @@ python tools\png_to_asc.py
 ## 2. Create the project
 
 - [ ] Open **Terrain Builder** (DayZ Tools → Terrain Builder).
-- [ ] **File → New project**. Name it `aotearoa`, location `P:\maps\aotearoa-1024\source`.
+- [ ] **File → New project**. Name it `aotearoa`, location `P:\maps\aotearoa1024\source`.
 - [ ] **File → Save project**.
 
 The console may say it cannot enumerate `aotearoa.cache`. That folder appears on the first save or import.
@@ -72,8 +72,8 @@ The console may say it cannot enumerate `aotearoa.cache`. That folder appears on
 |---|---|
 | Tile size | **512** px |
 | Desired overlap | **16** px |
-| Layers configuration file | `P:\maps\aotearoa-1024\source\layers.cfg` |
-| Output root folder | `P:\maps\aotearoa-1024\data\layers` |
+| Layers configuration file | `P:\maps\aotearoa1024\source\layers.cfg` |
+| Output root folder | `P:\maps\aotearoa1024\data\layers` |
 
 - [ ] Click **OK** and save.
 
@@ -83,7 +83,7 @@ The console may say it cannot enumerate `aotearoa.cache`. That folder appears on
 
 ## 4. Import the heightmap
 
-- [ ] **File → Import → Terrain**, choose `P:\maps\aotearoa-1024\source\heightmap_1024.asc`.
+- [ ] **File → Import → Terrain**, choose `P:\maps\aotearoa1024\source\heightmap_1024.asc`.
 - [ ] Accept the defaults. The header already has the corner and the 25 m cell.
 - [ ] Save, close the 3D view, and open it again (**View → 3D view**).
 
@@ -181,7 +181,7 @@ Positions are the same metres as the 4096 map, so they land on this mapframe. Sa
 ## 8. Roads
 
 - [ ] Add a layer called `roads`.
-- [ ] **File → Import → Shapes**, choose `P:\maps\aotearoa-1024\data\roads\roads.shp`. Keep `RoadsLib.cfg` in that folder.
+- [ ] **File → Import → Shapes**, choose `P:\maps\aotearoa1024\data\roads\roads.shp`. Keep `RoadsLib.cfg` in that folder.
 
 | ID | Type | Width |
 |---|---|---|
@@ -198,10 +198,26 @@ Positions are the same metres as the 4096 map, so they land on this mapframe. Sa
 
 - [ ] Save.
 - [ ] Right-click the mapframe → **Generate layers**. Tiles go to `data\layers`.
-- [ ] **File → Export → WRP** and save `P:\maps\aotearoa-1024\world\aotearoa.wrp`.
+- [ ] **File → Export → WRP** and save `P:\maps\aotearoa1024\world\aotearoa1024.wrp`.
 
-> Check: `data\layers` contains `s_*.paa`, `m_*.paa` and `p_*.rvmat`, and `aotearoa.wrp` exists.
+> Check: `data\layers` contains `s_*.paa`, `m_*.paa` and `p_*.rvmat`, and `world\aotearoa1024.wrp` exists.
 
 If a material in `layers.cfg` cannot be opened, `P:\DZ\surfaces\data\terrain\` is missing that `cp_*.rvmat`. Extract game data again. If a tile reports too many surfaces, merge farmland into pasture in the mask and in `layers.cfg`, then import the mask again.
 
-This repo is the Terrain Builder world. Packing a playable `@Aotearoa` mod, with `config.cpp` and the server mission, is the 4096 project in [aotearoa-dayz-map](https://github.com/KeybroAU/aotearoa-dayz-map). That config is written for the 6.25 m grid.
+---
+
+## 10. Pack the test mod and play it
+
+This is a separate world from the 4096 `@Aotearoa` mod. The class is `aotearoa1024` and the mod folder is `@Aotearoa1024`.
+
+- [ ] Double-click **`pack.bat`** in `P:\maps\aotearoa1024`.
+- [ ] Copy `dist\@Aotearoa1024` into the DayZ client and the DayZ Server folder.
+- [ ] Copy `dist\server\serverDZ.cfg`, `dist\server\start_server.bat` and `dist\server\mpmissions\dayzOffline.aotearoa1024` into the server. Set `passwordAdmin`.
+- [ ] Run `start_server.bat`.
+- [ ] Start DayZ with `-mod=@Aotearoa1024` and connect to `127.0.0.1:2302`.
+
+> Check, in game: you spawn on a coast in Farmer, Tramper or Beach gear. The map (M) shows the town names and the 1 km grid. Walking into a town finds buildings. The server `.RPT` names the world `aotearoa1024`.
+
+Leave `@Aotearoa` off this test. The two worlds use different prefixes, so they can both be installed, and only one is loaded.
+
+Loot is the vanilla economy on this terrain's positions. New Zealand food stays in `@AotearoaFood` on the 4096 server. Infected stand still until you generate `navmesh\aotearoa1024.nm` with NavMeshGenerator and pack again. Town signs are not in this test; their models are not packed.
